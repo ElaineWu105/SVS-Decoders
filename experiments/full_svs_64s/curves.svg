@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 705" width="1160" height="705" font-family="Arial, sans-serif" fill="#172c42">
+<title>Full SVS training loss and validation event AP by epoch</title>
+<desc>Means across three seeds. Each run trained to epoch 50. Dots mark validation measurements at epoch 1 and then every fifth epoch.</desc>
+<rect width="1160" height="705" fill="#ffffff"/>
+<text x="34" y="40" font-size="26" font-weight="700" fill="#172c42" text-anchor="start">Training and validation across all 50 epochs</text>
+<text x="34" y="70" font-size="17" font-weight="400" fill="#485f72" text-anchor="start">V-JEPA 2.1   /   64-second windows   /   Mean across three seeds   /   Original checkpoint selection rule</text>
+<text x="76" y="116" font-size="19" font-weight="700" fill="#172c42" text-anchor="start">Gate and TCN</text>
+<line x1="76" y1="140" x2="101" y2="140" stroke="#116984" stroke-width="3"/>
+<text x="108" y="145" font-size="15" font-weight="600" fill="#116984" text-anchor="start">Gate</text>
+<line x1="196" y1="140" x2="221" y2="140" stroke="#b5482a" stroke-width="3"/>
+<text x="228" y="145" font-size="15" font-weight="600" fill="#b5482a" text-anchor="start">TCN</text>
+<text x="76" y="183" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Training loss</text>
+<line x1="76" y1="362.0" x2="382" y2="362.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="367.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="76" y1="320.0" x2="382" y2="320.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="325.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.09</text>
+<line x1="76" y1="278.0" x2="382" y2="278.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="283.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.18</text>
+<line x1="76" y1="236.0" x2="382" y2="236.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="241.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.27</text>
+<line x1="76" y1="194.0" x2="382" y2="194.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="199.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.36</text>
+<text x="76.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="132.2" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="194.65" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="257.1" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="319.55" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="382.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="76.0,217.52 82.24,258.89 88.49,260.2 94.73,268.92 100.98,271.76 107.22,276.59 113.47,277.01 119.71,277.62 125.96,281.03 132.2,284.84 138.45,284.33 144.69,285.72 150.94,287.66 157.18,289.3 163.43,292.74 169.67,293.06 175.92,295.49 182.16,294.9 188.41,297.18 194.65,295.65 200.9,297.35 207.14,302.38 213.39,301.11 219.63,302.72 225.88,303.14 232.12,306.51 238.37,306.65 244.61,306.46 250.86,306.65 257.1,304.05 263.35,310.92 269.59,308.22 275.84,309.44 282.08,309.23 288.33,312.23 294.57,311.67 300.82,311.55 307.06,312.21 313.31,315.85 319.55,312.6 325.8,314.9 332.04,313.53 338.29,312.99 344.53,313.85 350.78,313.2 357.02,315.68 363.27,315.71 369.51,315.73 375.76,314.2 382.0,317.8" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="76.0,220.42 82.24,258.69 88.49,256.99 94.73,269.16 100.98,273.65 107.22,281.08 113.47,281.77 119.71,282.35 125.96,284.26 132.2,291.02 138.45,290.09 144.69,287.6 150.94,290.37 157.18,293.18 163.43,297.05 169.67,298.45 175.92,298.65 182.16,301.44 188.41,303.13 194.65,304.57 200.9,306.87 207.14,309.51 213.39,309.5 219.63,309.37 225.88,311.11 232.12,313.04 238.37,315.77 244.61,315.01 250.86,314.25 257.1,315.41 263.35,322.5 269.59,318.12 275.84,319.23 282.08,321.7 288.33,323.53 294.57,322.88 300.82,323.59 307.06,324.51 313.31,328.71 319.55,326.69 325.8,327.38 332.04,327.69 338.29,326.28 344.53,327.66 350.78,325.87 357.02,330.53 363.27,331.6 369.51,331.69 375.76,329.11 382.0,331.62" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="76" y="424" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Validation event AP@0.25</text>
+<line x1="76" y1="603.0" x2="382" y2="603.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="608.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="76" y1="561.0" x2="382" y2="561.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="566.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.03</text>
+<line x1="76" y1="519.0" x2="382" y2="519.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="524.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.06</text>
+<line x1="76" y1="477.0" x2="382" y2="477.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="482.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.09</text>
+<line x1="76" y1="435.0" x2="382" y2="435.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="67" y="440.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.12</text>
+<text x="76.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="132.2" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="194.65" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="257.1" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="319.55" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="382.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="76.0,601.89 100.98,583.16 132.2,542.63 163.43,540.25 194.65,547.92 225.88,539.62 257.1,533.84 288.33,522.83 319.55,531.87 350.78,525.4 382.0,526.75" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="76.0" cy="601.89" r="3.6" fill="#116984"/>
+<circle cx="100.98" cy="583.16" r="3.6" fill="#116984"/>
+<circle cx="132.2" cy="542.63" r="3.6" fill="#116984"/>
+<circle cx="163.43" cy="540.25" r="3.6" fill="#116984"/>
+<circle cx="194.65" cy="547.92" r="3.6" fill="#116984"/>
+<circle cx="225.88" cy="539.62" r="3.6" fill="#116984"/>
+<circle cx="257.1" cy="533.84" r="3.6" fill="#116984"/>
+<circle cx="288.33" cy="522.83" r="3.6" fill="#116984"/>
+<circle cx="319.55" cy="531.87" r="3.6" fill="#116984"/>
+<circle cx="350.78" cy="525.4" r="3.6" fill="#116984"/>
+<circle cx="382.0" cy="526.75" r="3.6" fill="#116984"/>
+<polyline points="76.0,601.68 100.98,588.34 132.2,550.02 163.43,518.15 194.65,515.41 225.88,485.41 257.1,475.11 288.33,488.07 319.55,496.0 350.78,486.4 382.0,491.7" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="76.0" cy="601.68" r="3.6" fill="#b5482a"/>
+<circle cx="100.98" cy="588.34" r="3.6" fill="#b5482a"/>
+<circle cx="132.2" cy="550.02" r="3.6" fill="#b5482a"/>
+<circle cx="163.43" cy="518.15" r="3.6" fill="#b5482a"/>
+<circle cx="194.65" cy="515.41" r="3.6" fill="#b5482a"/>
+<circle cx="225.88" cy="485.41" r="3.6" fill="#b5482a"/>
+<circle cx="257.1" cy="475.11" r="3.6" fill="#b5482a"/>
+<circle cx="288.33" cy="488.07" r="3.6" fill="#b5482a"/>
+<circle cx="319.55" cy="496.0" r="3.6" fill="#b5482a"/>
+<circle cx="350.78" cy="486.4" r="3.6" fill="#b5482a"/>
+<circle cx="382.0" cy="491.7" r="3.6" fill="#b5482a"/>
+<text x="229.0" y="645" font-size="14" font-weight="400" fill="#526878" text-anchor="middle">Epoch</text>
+<text x="453" y="116" font-size="19" font-weight="700" fill="#172c42" text-anchor="start">Local and temporal RoPE</text>
+<line x1="453" y1="140" x2="478" y2="140" stroke="#116984" stroke-width="3"/>
+<text x="485" y="145" font-size="15" font-weight="600" fill="#116984" text-anchor="start">Local</text>
+<line x1="573" y1="140" x2="598" y2="140" stroke="#b5482a" stroke-width="3"/>
+<text x="605" y="145" font-size="15" font-weight="600" fill="#b5482a" text-anchor="start">Bi-RoPE</text>
+<text x="453" y="183" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Training loss</text>
+<line x1="453" y1="362.0" x2="759" y2="362.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="367.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="453" y1="320.0" x2="759" y2="320.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="325.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.30</text>
+<line x1="453" y1="278.0" x2="759" y2="278.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="283.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.60</text>
+<line x1="453" y1="236.0" x2="759" y2="236.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="241.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.90</text>
+<line x1="453" y1="194.0" x2="759" y2="194.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="199.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">1.20</text>
+<text x="453.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="509.2" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="571.65" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="634.1" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="696.55" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="759.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="453.0,215.18 459.24,328.47 465.49,335.49 471.73,338.74 477.98,339.07 484.22,339.63 490.47,339.79 496.71,339.91 502.96,340.47 509.2,341.42 515.45,341.62 521.69,341.9 527.94,342.79 534.18,342.52 540.43,343.23 546.67,343.58 552.92,343.35 559.16,343.04 565.41,343.45 571.65,344.33 577.9,343.84 584.14,344.99 590.39,343.8 596.63,344.92 602.88,344.76 609.12,346.07 615.37,346.47 621.61,346.3 627.86,345.78 634.1,344.99 640.35,346.83 646.59,346.99 652.84,347.42 659.08,347.46 665.33,348.18 671.57,347.47 677.82,348.21 684.06,348.2 690.31,349.12 696.55,348.69 702.8,348.8 709.04,348.12 715.29,348.99 721.53,349.05 727.78,349.74 734.02,349.66 740.27,350.46 746.51,350.94 752.76,349.78 759.0,350.79" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="453.0,290.16 459.24,335.08 465.49,335.67 471.73,337.39 477.98,337.13 484.22,337.74 490.47,337.35 496.71,337.73 502.96,338.39 509.2,339.66 515.45,339.92 521.69,340.39 527.94,341.86 534.18,342.0 540.43,342.1 546.67,343.54 552.92,343.61 559.16,344.54 565.41,345.17 571.65,345.34 577.9,345.0 584.14,346.85 590.39,345.97 596.63,346.44 602.88,346.69 609.12,347.79 615.37,348.54 621.61,348.15 627.86,347.91 634.1,348.23 640.35,349.94 646.59,349.9 652.84,350.62 659.08,350.02 665.33,350.86 671.57,350.65 677.82,351.55 684.06,351.87 690.31,353.13 696.55,352.71 702.8,352.57 709.04,352.81 715.29,352.91 721.53,353.96 727.78,353.74 734.02,354.94 740.27,355.25 746.51,355.96 752.76,355.01 759.0,355.98" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="453" y="424" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Validation event AP@0.25</text>
+<line x1="453" y1="603.0" x2="759" y2="603.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="608.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="453" y1="561.0" x2="759" y2="561.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="566.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.03</text>
+<line x1="453" y1="519.0" x2="759" y2="519.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="524.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.06</text>
+<line x1="453" y1="477.0" x2="759" y2="477.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="482.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.09</text>
+<line x1="453" y1="435.0" x2="759" y2="435.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="444" y="440.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.12</text>
+<text x="453.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="509.2" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="571.65" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="634.1" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="696.55" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="759.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="453.0,602.24 477.98,597.48 509.2,589.21 540.43,566.14 571.65,550.71 602.88,539.87 634.1,539.16 665.33,522.77 696.55,533.3 727.78,522.79 759.0,526.93" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="453.0" cy="602.24" r="3.6" fill="#116984"/>
+<circle cx="477.98" cy="597.48" r="3.6" fill="#116984"/>
+<circle cx="509.2" cy="589.21" r="3.6" fill="#116984"/>
+<circle cx="540.43" cy="566.14" r="3.6" fill="#116984"/>
+<circle cx="571.65" cy="550.71" r="3.6" fill="#116984"/>
+<circle cx="602.88" cy="539.87" r="3.6" fill="#116984"/>
+<circle cx="634.1" cy="539.16" r="3.6" fill="#116984"/>
+<circle cx="665.33" cy="522.77" r="3.6" fill="#116984"/>
+<circle cx="696.55" cy="533.3" r="3.6" fill="#116984"/>
+<circle cx="727.78" cy="522.79" r="3.6" fill="#116984"/>
+<circle cx="759.0" cy="526.93" r="3.6" fill="#116984"/>
+<polyline points="453.0,598.94 477.98,601.32 509.2,592.51 540.43,573.24 571.65,551.21 602.88,545.16 634.1,522.71 665.33,500.2 696.55,505.08 727.78,492.02 759.0,493.47" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="453.0" cy="598.94" r="3.6" fill="#b5482a"/>
+<circle cx="477.98" cy="601.32" r="3.6" fill="#b5482a"/>
+<circle cx="509.2" cy="592.51" r="3.6" fill="#b5482a"/>
+<circle cx="540.43" cy="573.24" r="3.6" fill="#b5482a"/>
+<circle cx="571.65" cy="551.21" r="3.6" fill="#b5482a"/>
+<circle cx="602.88" cy="545.16" r="3.6" fill="#b5482a"/>
+<circle cx="634.1" cy="522.71" r="3.6" fill="#b5482a"/>
+<circle cx="665.33" cy="500.2" r="3.6" fill="#b5482a"/>
+<circle cx="696.55" cy="505.08" r="3.6" fill="#b5482a"/>
+<circle cx="727.78" cy="492.02" r="3.6" fill="#b5482a"/>
+<circle cx="759.0" cy="493.47" r="3.6" fill="#b5482a"/>
+<text x="606.0" y="645" font-size="14" font-weight="400" fill="#526878" text-anchor="middle">Epoch</text>
+<text x="830" y="116" font-size="19" font-weight="700" fill="#172c42" text-anchor="start">Per-second classification</text>
+<line x1="830" y1="140" x2="855" y2="140" stroke="#116984" stroke-width="3"/>
+<text x="862" y="145" font-size="15" font-weight="600" fill="#116984" text-anchor="start">Local</text>
+<line x1="950" y1="140" x2="975" y2="140" stroke="#b5482a" stroke-width="3"/>
+<text x="982" y="145" font-size="15" font-weight="600" fill="#b5482a" text-anchor="start">Bi-RoPE</text>
+<text x="830" y="183" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Training loss</text>
+<line x1="830" y1="362.0" x2="1136" y2="362.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="367.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="830" y1="320.0" x2="1136" y2="320.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="325.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.20</text>
+<line x1="830" y1="278.0" x2="1136" y2="278.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="283.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.40</text>
+<line x1="830" y1="236.0" x2="1136" y2="236.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="241.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.60</text>
+<line x1="830" y1="194.0" x2="1136" y2="194.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="199.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.80</text>
+<text x="830.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="886.2" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="948.65" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="1011.1" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="1073.55" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="1136.0" y="381" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="830.0,208.82 836.24,318.3 842.49,324.97 848.73,328.6 854.98,329.04 861.22,329.47 867.47,329.64 873.71,329.95 879.96,331.03 886.2,332.59 892.45,332.97 898.69,333.15 904.94,334.35 911.18,333.84 917.43,335.15 923.67,335.65 929.92,335.03 936.16,335.04 942.41,335.93 948.65,336.38 954.9,335.62 961.14,337.83 967.39,336.79 973.63,337.76 979.88,336.8 986.12,339.25 992.37,339.97 998.61,339.8 1004.86,339.02 1011.1,337.59 1017.35,340.3 1023.59,340.41 1029.84,341.12 1036.08,341.13 1042.33,341.98 1048.57,341.48 1054.82,342.67 1061.06,342.42 1067.31,343.36 1073.55,342.78 1079.8,343.52 1086.04,342.81 1092.29,343.05 1098.53,342.66 1104.78,343.89 1111.02,343.97 1117.27,344.92 1123.51,346.09 1129.76,344.68 1136.0,346.85" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="830.0,282.57 836.24,322.97 842.49,323.45 848.73,326.24 854.98,325.93 861.22,326.7 867.47,326.66 873.71,327.54 879.96,328.75 886.2,330.76 892.45,331.16 898.69,332.09 904.94,333.88 911.18,334.02 917.43,334.87 923.67,335.78 929.92,335.42 936.16,336.93 942.41,337.24 948.65,337.65 954.9,337.93 961.14,340.31 967.39,338.63 973.63,339.33 979.88,340.17 986.12,341.53 992.37,342.35 998.61,341.09 1004.86,339.96 1011.1,341.32 1017.35,344.21 1023.59,344.06 1029.84,343.78 1036.08,343.1 1042.33,344.29 1048.57,345.42 1054.82,346.0 1061.06,346.48 1067.31,348.74 1073.55,347.67 1079.8,347.94 1086.04,349.74 1092.29,348.79 1098.53,348.07 1104.78,349.48 1111.02,351.04 1117.27,351.81 1123.51,352.54 1129.76,351.94 1136.0,353.94" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="830" y="424" font-size="15" font-weight="600" fill="#172c42" text-anchor="start">Validation event AP@0.25</text>
+<line x1="830" y1="603.0" x2="1136" y2="603.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="608.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.00</text>
+<line x1="830" y1="561.0" x2="1136" y2="561.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="566.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.03</text>
+<line x1="830" y1="519.0" x2="1136" y2="519.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="524.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.06</text>
+<line x1="830" y1="477.0" x2="1136" y2="477.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="482.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.09</text>
+<line x1="830" y1="435.0" x2="1136" y2="435.0" stroke="#e3e9ee" stroke-width="1"/>
+<text x="821" y="440.0" font-size="13" font-weight="400" fill="#526878" text-anchor="end">0.12</text>
+<text x="830.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">1</text>
+<text x="886.2" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">10</text>
+<text x="948.65" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">20</text>
+<text x="1011.1" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">30</text>
+<text x="1073.55" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">40</text>
+<text x="1136.0" y="622" font-size="13" font-weight="400" fill="#526878" text-anchor="middle">50</text>
+<polyline points="830.0,601.7 854.98,592.57 886.2,586.99 917.43,564.86 948.65,551.97 979.88,541.79 1011.1,541.13 1042.33,526.08 1073.55,534.1 1104.78,534.99 1136.0,525.58" fill="none" stroke="#116984" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="830.0" cy="601.7" r="3.6" fill="#116984"/>
+<circle cx="854.98" cy="592.57" r="3.6" fill="#116984"/>
+<circle cx="886.2" cy="586.99" r="3.6" fill="#116984"/>
+<circle cx="917.43" cy="564.86" r="3.6" fill="#116984"/>
+<circle cx="948.65" cy="551.97" r="3.6" fill="#116984"/>
+<circle cx="979.88" cy="541.79" r="3.6" fill="#116984"/>
+<circle cx="1011.1" cy="541.13" r="3.6" fill="#116984"/>
+<circle cx="1042.33" cy="526.08" r="3.6" fill="#116984"/>
+<circle cx="1073.55" cy="534.1" r="3.6" fill="#116984"/>
+<circle cx="1104.78" cy="534.99" r="3.6" fill="#116984"/>
+<circle cx="1136.0" cy="525.58" r="3.6" fill="#116984"/>
+<polyline points="830.0,601.45 854.98,601.5 886.2,593.71 917.43,560.31 948.65,541.61 979.88,542.09 1011.1,516.45 1042.33,498.94 1073.55,509.94 1104.78,496.09 1136.0,504.16" fill="none" stroke="#b5482a" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="830.0" cy="601.45" r="3.6" fill="#b5482a"/>
+<circle cx="854.98" cy="601.5" r="3.6" fill="#b5482a"/>
+<circle cx="886.2" cy="593.71" r="3.6" fill="#b5482a"/>
+<circle cx="917.43" cy="560.31" r="3.6" fill="#b5482a"/>
+<circle cx="948.65" cy="541.61" r="3.6" fill="#b5482a"/>
+<circle cx="979.88" cy="542.09" r="3.6" fill="#b5482a"/>
+<circle cx="1011.1" cy="516.45" r="3.6" fill="#b5482a"/>
+<circle cx="1042.33" cy="498.94" r="3.6" fill="#b5482a"/>
+<circle cx="1073.55" cy="509.94" r="3.6" fill="#b5482a"/>
+<circle cx="1104.78" cy="496.09" r="3.6" fill="#b5482a"/>
+<circle cx="1136.0" cy="504.16" r="3.6" fill="#b5482a"/>
+<text x="983.0" y="645" font-size="14" font-weight="400" fill="#526878" text-anchor="middle">Epoch</text>
+<text x="34" y="684" font-size="15" font-weight="400" fill="#485f72" text-anchor="start">Dots mark validation checks. Loss scales differ across panels. Each seed selected its own checkpoint.</text>
+</svg>

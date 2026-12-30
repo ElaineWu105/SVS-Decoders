@@ -6,6 +6,12 @@ decoding used in the 64-second comparison. [中文实现详解](docs/implementat
 
 ![Gate, Local and RoPE from patch features to bleeding scores](docs/decoders.png)
 
+## Training logs
+
+[Full SVS, V-JEPA 2.1, 64 seconds](experiments/full_svs_64s/) includes per-epoch training loss,
+validation event AP, selected checkpoints, test metrics and a three-policy checkpoint comparison.
+The [log checker](experiments/full_svs_64s/check_logs.py) runs without the private dataset.
+
 ## Quick start
 
 From the repository root, use a Python environment with PyTorch and NumPy.
