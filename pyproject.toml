@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svs-decoders"
+version = "0.1.0"
+description = "Spatial pooling, temporal decoding and bleeding event scoring on frozen video features"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy>=1.23"]
+
+[tool.setuptools]
+packages = ["svs_decoders"]
+
+[tool.setuptools.data-files]
+"share/svs-decoders" = ["NOTICE.md"]
+"share/svs-decoders/licenses" = ["licenses/Apache-2.0.txt", "licenses/MIT-Meta.txt"]
